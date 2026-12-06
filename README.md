@@ -10,7 +10,7 @@ Generate a fast, static, responsive link-in-bio webpage from a simple YAML or JS
 - Safe-by-default: escapes HTML and blocks unsafe URL schemes (`javascript:`, `data:`).
 - Includes `.nojekyll` for instant GitHub Pages deployment.
 
-![demo](docs/demo.gif) <!-- TODO: add screenshot/GIF -->
+![linkinbio-generator demo](docs/demo.svg)
 
 ## Install
 
