@@ -1,0 +1,13 @@
+{
+  "name": "Rohan Deshmukh",
+  "bio": "Indie maker & designer.",
+  "theme": "midnight",
+  "links": [
+    { "label": "Personal Site", "url": "https://example.com" },
+    { "label": "Projects", "url": "https://github.com/example" }
+  ],
+  "socials": [
+    { "label": "Email", "url": "mailto:rohan@example.com" }
+  ],
+  "footer": "MIT Open Source"
+}

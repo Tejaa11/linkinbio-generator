@@ -1,0 +1,65 @@
+# linkinbio-generator
+
+Generate a fast, static, responsive link-in-bio webpage from a simple YAML or JSON config file.
+
+## Features
+
+- Reads YAML (`.yaml`/`.yml`) or JSON (`.json`) profiles.
+- Four built-in themes: `minimal`, `midnight`, `sunset`, and `forest`.
+- Self-contained single `index.html` output (zero external fonts, scripts, or tracking).
+- Safe-by-default: escapes HTML and blocks unsafe URL schemes (`javascript:`, `data:`).
+- Includes `.nojekyll` for instant GitHub Pages deployment.
+
+![demo](docs/demo.gif) <!-- TODO: add screenshot/GIF -->
+
+## Install
+
+```bash
+cd projects/linkinbio-generator
+npm install
+npm run build
+```
+
+## Usage
+
+Build the sample site:
+
+```bash
+npm start -- build examples/profile.yaml --out dist-site
+```
+
+Override the theme on the fly:
+
+```bash
+npm start -- build examples/profile.json --out dist-site --theme sunset
+```
+
+### One-command GitHub Pages deploy
+
+```bash
+npx gh-pages -d dist-site
+```
+
+Or deploy automatically with GitHub Actions by uploading `dist-site` via `actions/upload-pages-artifact` + `actions/deploy-pages`.
+
+## Running tests
+
+```bash
+npm test
+```
+
+## Contributing
+
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and commit guidelines.
+
+### Good first issues
+
+1. Add a `--watch` flag that rebuilds `index.html` whenever `profile.yaml` changes.
+2. Add custom CSS variable overrides (`accentColor`, `fontFamily`) in the YAML schema.
+3. Generate an OpenGraph meta block (`og:title`, `og:description`, `og:image`) in `renderHtml`.
+
+## Roadmap
+
+- [ ] Built-in preview server (`linkinbio serve`)
+- [ ] Optional QR code SVG embed for sharing offline
+- [ ] Multi-profile workspace build

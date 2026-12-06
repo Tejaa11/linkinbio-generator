@@ -1,0 +1,17 @@
+name: Asha Kulkarni
+bio: Open-source developer & educator in Karnataka. Building small, useful tools.
+theme: forest
+links:
+  - label: GitHub Portfolio
+    url: https://github.com/example/open-source-toolkit
+    badge: New
+  - label: Weekly Tech Notes
+    url: https://example.com/notes
+  - label: Book a 15-min Chat
+    url: https://example.com/book
+socials:
+  - label: GitHub
+    url: https://github.com/example
+  - label: Email
+    url: mailto:asha@example.com
+footer: Built with linkinbio-generator

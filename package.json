@@ -1,0 +1,23 @@
+{
+  "name": "linkinbio-generator",
+  "version": "0.1.0",
+  "description": "Generate a static responsive link-in-bio site from YAML or JSON.",
+  "type": "module",
+  "bin": {
+    "linkinbio": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
